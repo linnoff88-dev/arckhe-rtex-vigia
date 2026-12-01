@@ -1,6 +1,6 @@
 # rtex-vigia
 
-[![rtex-vigia](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![rtex-vigia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ rtex-vigia, o rtexv, es un formato de video corto y vertical para contar una not
 
 ## 📖 Guía de uso
 
-Guía completa: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/es/**
 
 ## Empieza pidiéndoselo a tu IA
 
@@ -83,7 +83,7 @@ Detalles y medidas: [formato/FORMATO.md](formato/FORMATO.md) (en portugués).
 Necesitas Python 3.9 o una versión posterior, sin otras dependencias.
 
 ```bash
-git clone https://github.com/linnoff88-dev/rtex-vigia.git
+git clone https://github.com/linnoff88-dev/arckhe-rtex-vigia.git
 cd rtex-vigia
 bin/rtexv novo roteiros/meu-tema.json
 bin/rtexv checar roteiros/meu-tema.json

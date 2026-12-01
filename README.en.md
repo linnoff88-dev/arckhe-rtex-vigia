@@ -1,6 +1,6 @@
 # rtex-vigia
 
-[![rtex-vigia](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![rtex-vigia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ rtex-vigia, or rtexv, is a short vertical video format for telling a news story 
 
 ## 📖 User guide
 
-Full guide: **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide: **https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/en/**
 
 ## Start by asking your AI
 
@@ -83,7 +83,7 @@ Details and measurements: [format/FORMATO.md](formato/FORMATO.md) (in Portuguese
 Requires Python 3.9 or newer, with no other dependencies.
 
 ```bash
-git clone https://github.com/linnoff88-dev/rtex-vigia.git
+git clone https://github.com/linnoff88-dev/arckhe-rtex-vigia.git
 cd rtex-vigia
 bin/rtexv novo roteiros/meu-tema.json
 bin/rtexv checar roteiros/meu-tema.json
