@@ -25,9 +25,9 @@ Reglas del formato:
 - Visual: titular corto, subtítulos de 2 o 3 palabras por vez, imágenes realistas y números grandes. Nunca generes con IA el rostro de otra persona real para las imágenes.
 
 Si puedes abrirlos, mira estos ejemplos. Si no puedes, avísame y sigue solo las reglas de arriba:
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/cirurgia-raio-x/roteiro.md
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/so-tres-ferramentas/roteiro.md
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/ia-sem-internet/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/cirurgia-raio-x/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/so-tres-ferramentas/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/ia-sem-internet/roteiro.md
 
 Antes de escribir, pregúntame y espera mis respuestas:
 1. ¿Cuál es el tema?

@@ -1,8 +1,8 @@
 ï»¿# rtex-vigia
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -31,9 +31,9 @@ Regras do formato:
 - Visual: manchete curta, legenda de 2 ou 3 palavras por vez, imagens realistas e nêÂºmeros grandes. Nas imagens, nunca gere com IA o rosto de outra pessoa real.
 
 Se conseguir abrir, veja estes exemplos. Se nêÂ£o conseguir, me avise e siga sêÂ³ as regras acima:
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/cirurgia-raio-x/roteiro.md
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/so-tres-ferramentas/roteiro.md
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/ia-sem-internet/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/cirurgia-raio-x/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/so-tres-ferramentas/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/ia-sem-internet/roteiro.md
 
 Antes de escrever, me pergunte e espere as respostas:
 1. Qual êÂ© o assunto?
@@ -117,6 +117,6 @@ Testes: `python3 -m unittest discover -s tests`
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

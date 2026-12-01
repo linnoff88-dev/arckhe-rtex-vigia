@@ -25,9 +25,9 @@ Format rules:
 - Visuals: a short headline, captions with 2 or 3 words at a time, realistic images, and large numbers. Never use AI to generate images of another real person’s face.
 
 If you can open them, take a look at these examples. If you can’t, let me know and follow only the rules above:
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/cirurgia-raio-x/roteiro.md
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/so-tres-ferramentas/roteiro.md
-https://github.com/linnoff88-dev/rtex-vigia/blob/main/exemplos/ia-sem-internet/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/cirurgia-raio-x/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/so-tres-ferramentas/roteiro.md
+https://github.com/linnoff88-dev/arckhe-rtex-vigia/blob/main/exemplos/ia-sem-internet/roteiro.md
 
 Before writing, ask me these questions and wait for my answers:
 1. What’s the topic?
