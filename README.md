@@ -74,9 +74,9 @@ Detalhes e medidas: [formato/FORMATO.md](formato/FORMATO.md).
 | 3 | Escrever os blocos | Preencher o arquivo seguindo `formato/FORMATO.md` | 🧠 |
 | 4 | Conferir os fatos | Checar cada número e data em fonte confiável | 🧠 |
 | 5 | Conferir o formato | `bin/rtexv checar roteiros/meu-tema.json` | ⚙️ |
-| 6 | Gravar | Câmera ou avatar. Na ARCKHÉ AI, o [explicavideos](https://github.com/linnoff88-dev/explicavideos) cuida do avatar | 🧠 |
+| 6 | Gravar | Câmera ou avatar. Na ARCKHÉ AI, o [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) cuida do avatar | 🧠 |
 | 7 | Montar | Na ARCKHÉ AI, o explicavideos no perfil viral, em 9:16 | 🤖 |
-| 8 | Publicar | Na ARCKHÉ AI, a fila do [yt-pub-x3](https://github.com/linnoff88-dev/yt-pub-x3) | ⚙️ |
+| 8 | Publicar | Na ARCKHÉ AI, a fila do [yt-pub-x3](https://github.com/linnoff88-dev/arckhe-yt-pub-x3) | ⚙️ |
 
 ## Instalação técnica
 

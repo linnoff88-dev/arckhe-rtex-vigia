@@ -1,6 +1,6 @@
 # rtex-vigia
 
-[![rtex-vigia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/es/)
+[![rtex-vigia](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/)](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -74,9 +74,9 @@ Detalles y medidas: [formato/FORMATO.md](formato/FORMATO.md) (en portugués).
 | 3 | Escribir los bloques | Completar el archivo siguiendo `formato/FORMATO.md` | 🧠 |
 | 4 | Comprobar los datos | Verificar cada número y fecha en una fuente confiable | 🧠 |
 | 5 | Comprobar el formato | `bin/rtexv checar roteiros/meu-tema.json` | ⚙️ |
-| 6 | Grabar | Cámara o avatar. En ARCKHÉ, [explicavideos](https://github.com/linnoff88-dev/explicavideos) se encarga del avatar | 🧠 |
+| 6 | Grabar | Cámara o avatar. En ARCKHÉ, [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) se encarga del avatar | 🧠 |
 | 7 | Montar | En ARCKHÉ, explicavideos con el perfil viral, en 9:16 | 🤖 |
-| 8 | Publicar | En ARCKHÉ, la cola de [yt-pub-x3](https://github.com/linnoff88-dev/yt-pub-x3) | ⚙️ |
+| 8 | Publicar | En ARCKHÉ, la cola de [yt-pub-x3](https://github.com/linnoff88-dev/arckhe-yt-pub-x3) | ⚙️ |
 
 ## Instalación técnica
 

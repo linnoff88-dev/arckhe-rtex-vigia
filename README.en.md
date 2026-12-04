@@ -1,6 +1,6 @@
 # rtex-vigia
 
-[![rtex-vigia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/en/)
+[![rtex-vigia](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/)](https://linnoff88-dev.github.io/arckhe-rtex-vigia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -74,9 +74,9 @@ Details and measurements: [format/FORMATO.md](formato/FORMATO.md) (in Portuguese
 | 3 | Write the blocks | Fill in the file following `formato/FORMATO.md` | 🧠 |
 | 4 | Verify the facts | Check each number and date against a reliable source | 🧠 |
 | 5 | Check the format | `bin/rtexv checar roteiros/meu-tema.json` | ⚙️ |
-| 6 | Record | Camera or avatar. At ARCKHÉ, [explicavideos](https://github.com/linnoff88-dev/explicavideos) handles the avatar | 🧠 |
+| 6 | Record | Camera or avatar. At ARCKHÉ, [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) handles the avatar | 🧠 |
 | 7 | Assemble | At ARCKHÉ, explicavideos in viral profile, in 9:16 | 🤖 |
-| 8 | Publish | At ARCKHÉ, the [yt-pub-x3](https://github.com/linnoff88-dev/yt-pub-x3) queue | ⚙️ |
+| 8 | Publish | At ARCKHÉ, the [yt-pub-x3](https://github.com/linnoff88-dev/arckhe-yt-pub-x3) queue | ⚙️ |
 
 ## Technical installation
 
